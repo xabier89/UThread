@@ -1,0 +1,17 @@
+UThread — Proprietary Software Notice
+
+Copyright © 2026 Xabier Clemente. All rights reserved.
+
+UThread is provided free of charge for personal and professional use.
+
+Permission to use UThread does not constitute permission to redistribute, repackage, commercially exploit, or misrepresent the authorship of the software.
+
+Unauthorized redistribution, publication of modified copies, and use of the UThread name or branding in a manner that falsely implies affiliation or endorsement are prohibited, except where applicable law expressly permits such activities.
+
+All rights not expressly granted are reserved.
+
+Official project:
+https://github.com/xabier89/UThread
+
+Official website:
+https://xabier89.github.io/UThread/
